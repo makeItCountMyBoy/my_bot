@@ -1,0 +1,10 @@
+repositories:
+  libcamera:
+    type: git
+    url: https://github.com/raspberrypi/libcamera.git
+    version: 9fe1678b8ad5fbae875942b55b58ade23014194c
+
+  camera_ros:
+    type: git
+    url: https://github.com/christianrauch/camera_ros.git
+    version: 9e94b5b6d6cacbe77dc893d54735f06b4a2fd16f
